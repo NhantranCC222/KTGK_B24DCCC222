@@ -1,0 +1,29 @@
+import React from 'react';
+import { NavLink } from 'react-router-dom';
+
+const Navbar: React.FC = () => {
+  return (
+    <nav>
+      <ul>
+        <li>
+          <NavLink
+            to="/"
+            className={({ isActive }) => (isActive ? 'active' : '')}
+          >
+            Trang chủ
+          </NavLink>
+        </li>
+        <li>
+          <NavLink
+            to="/create"
+            className={({ isActive }) => (isActive ? 'active' : '')}
+          >
+            Viết bài mới
+          </NavLink>
+        </li>
+      </ul>
+    </nav>
+  );
+};
+
+export default Navbar;
